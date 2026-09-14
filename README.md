@@ -46,4 +46,6 @@ This project demonstrates how to build a functional SOC lab using a single Windo
 - [x] sysmon setup in windows
 - [x] agent-setup update
 - [x] Configure Wazuh to Collect Sysmon Logs
+- [ ] Rebuild Lab plan (resolve agent-server communication & limited storage)
+- [ ] Rebuild Lab Update
       
