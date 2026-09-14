@@ -35,8 +35,7 @@ This project demonstrates how to build a functional SOC lab using a single Windo
 
 ## Implemented Simulations
 
-- [x] ssh BruteForce Attack (T1110)
-* [ ] SSH Brute-Force Attack
+* [x] ssh BruteForce Attack (T1110)
 * [ ] RDP Brute-Force Attack
 * [ ] Windows Account Brute-Force / Password Spraying
 * [ ] Malicious PowerShell Execution
