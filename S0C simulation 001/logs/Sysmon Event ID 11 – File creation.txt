@@ -1,0 +1,88 @@
+{
+  "_index": "wazuh-alerts-4.x-2026.12.18",
+  "_id": "SfsOjKIB-HqaI3S1d76J",
+  "_score": 1,
+  "_source": {
+    "agent": {
+      "ip": "192.168.1.10",
+      "name": "winUser01",
+      "id": "001"
+    },
+    "manager": {
+      "name": "wazuh.manager"
+    },
+    "data": {
+      "win": {
+        "eventdata": {
+          "image": "C:\\\\Users\\\\alexa\\\\Downloads\\\\software update\\\\updater.exe",
+          "processGuid": "{7a79861d-8eaf-6b24-f00c-00000000a400}",
+          "processId": "4924",
+          "utcTime": "2026-12-18 01:39:08.814",
+          "targetFilename": "C:\\\\Users\\\\alexa\\\\AppData\\\\Local\\\\Temp\\\\_MEI0000133c2\\\\checker.ps1",
+          "ruleName": "technique_id=T1059.001,technique_name=PowerShell",
+          "creationUtcTime": "2026-12-18 01:39:08.814",
+          "user": "solaris\\\\alexa"
+        },
+        "system": {
+          "eventID": "11",
+          "keywords": "0x8000000000000000",
+          "providerGuid": "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}",
+          "level": "4",
+          "channel": "Microsoft-Windows-Sysmon/Operational",
+          "opcode": "0",
+          "message": "\"File created:\r\nRuleName: technique_id=T1059.001,technique_name=PowerShell\r\nUtcTime: 2026-12-18 01:39:08.814\r\nProcessGuid: {7a79861d-8eaf-6b24-f00c-00000000a400}\r\nProcessId: 4924\r\nImage: C:\\Users\\alexa\\Downloads\\software update\\updater.exe\r\nTargetFilename: C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI0000133c2\\checker.ps1\r\nCreationUtcTime: 2026-12-18 01:39:08.814\r\nUser: solaris\\alexa\"",
+          "version": "2",
+          "systemTime": "2026-12-18T01:39:08.8205850Z",
+          "eventRecordID": "8682090",
+          "threadID": "7608",
+          "computer": "solaris",
+          "task": "11",
+          "processID": "5520",
+          "severityValue": "INFORMATION",
+          "providerName": "Microsoft-Windows-Sysmon"
+        }
+      }
+    },
+    "rule": {
+      "firedtimes": 14,
+      "mail": true,
+      "level": 15,
+      "description": "Executable file dropped in folder commonly used by malware",
+      "groups": [
+        "sysmon",
+        "sysmon_eid11_detections",
+        "windows"
+      ],
+      "mitre": {
+        "technique": [
+          "Ingress Tool Transfer"
+        ],
+        "id": [
+          "T1105"
+        ],
+        "tactic": [
+          "Command and Control"
+        ]
+      },
+      "id": "92213"
+    },
+    "decoder": {
+      "name": "windows_eventchannel"
+    },
+    "input": {
+      "type": "log"
+    },
+    "@timestamp": "2026-12-18T01:39:09.829Z",
+    "location": "EventChannel",
+    "id": "1797557949.4229415",
+    "timestamp": "2026-12-18T01:39:09.829+0000"
+  },
+  "fields": {
+    "timestamp": [
+      "2026-12-18T01:39:09.829Z"
+    ],
+    "@timestamp": [
+      "2026-12-18T01:39:09.829Z"
+    ]
+  }
+}
