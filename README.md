@@ -42,9 +42,9 @@
 ## To-Do List
 
 - [x] Suspicious Software Update / Phishing Simulation
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
+- [ ] -
+- [ ] -
+- [ ] -
+- [ ] -
+- [ ] -
 
