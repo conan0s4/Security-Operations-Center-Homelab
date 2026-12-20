@@ -1,4 +1,4 @@
-<h1 align="center">Budget-Friendly SOC Lab</h1>
+<h1 align="center">SOC Lab</h1>
 <h3>Why this lab?</h3>
 <br>
 <blockquote>
